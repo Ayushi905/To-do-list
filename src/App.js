@@ -1,30 +1,34 @@
 import logo from './logo.svg';
 import './App.css';
-
+import Header from "./MyComponents/Header";
+import ToDos from "./MyComponents/ToDos";
+import Footer from "./MyComponents/Footer";
 function App() {
+  let todos = [
+    {sno: 1,
+    title: "Go to the Market",
+    desc: "You need to go to the market to get this job done"
+    },
+    {
+      sno: 2,
+      title: "Solving DSA 3 problems",
+      desc: "You need to solve 3 questions of DSA today"
+    },
+    
+    {
+    sno: 3,
+    title: "Badminton Practice",
+    desc: "You need to go for the Badminton Practice"
+    }
+  ]
+    
   return (
-    <nav class="navbar navbar-expand-lg bg-body-tertiary">
-      <div class="container-fluid">
-        <a class="navbar-brand" href="#">To-dO-List</a>
-        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
-          <span class="navbar-toggler-icon"></span>
-        </button>
-        <div class="collapse navbar-collapse" id="navbarSupportedContent">
-          <ul class="navbar-nav me-auto mb-2 mb-lg-0">
-            <li class="nav-item">
-              <a class="nav-link active" aria-current="page" href="#">Home</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="#">About</a>
-            </li>
-          </ul>
-          <form class="d-flex" role="search">
-            <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
-            <button class="btn btn-outline-success" type="submit">Search</button>
-          </form>
-        </div>
-      </div>
-    </nav>
+    <>
+      <Header/>
+      <ToDos todos={todos}/> {/* this will pass todos object which 
+      is created above in ToDos.js which will be accepted by props*/}
+      <Footer/>
+    </>
   );
 }
 

@@ -1,0 +1,12 @@
+.buttons{
+    display:flex;
+    gap:10px;
+}
+.success{
+    background-color: rgb(10, 91, 10);
+    color: aliceblue;
+}
+.danger{
+    background-color: crimson;
+    color: aliceblue;
+}

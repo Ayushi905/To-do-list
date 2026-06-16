@@ -1,0 +1,7 @@
+.foot{
+    background-color: black;
+    height: 60px;
+    width: 100%;
+    position: fixed;
+    bottom: 0;
+}
